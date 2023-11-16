@@ -33,13 +33,22 @@ The target students for this project are those enrolled in the Object-Oriented P
 # Design
 ## 1. Design Patterns Used
 * ### **Observer Design Pattern**
-<p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br \></p>
+<p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br\></p>
 
-* [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371074/Observer.Design.Pattern.pdf)
+[Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371074/Observer.Design.Pattern.pdf)
 
 * ### **Strategy Design Pattern**
 * ### **Factory Design Pattern**
+<p>The Factory Pattern is employed in the project to dynamically create file processors for the extraction and processing of Java files from submitted zipped files. The Factory is responsible for instantiating the appropriate processor based on the file type, promoting scalability and maintaining a clear separation of concerns in the file processing module.<br\><p>
+
+[Factory Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371303/Factory.Design.Pattern.pdf)
+
 
 ## 2. SOLID Principles
 * ### **Observer Design Pattern**
-* [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371036/SOLID.Principles-.Observer.Design.Pattern.pdf)
+[SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371036/SOLID.Principles-.Observer.Design.Pattern.pdf)
+
+* ### **Strategy Design Pattern**
+
+* ### **Factory Design Pattern**
+[SOLID Principles- Factory Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371456/SOLID.Principles-.Factory.Design.Pattern.pdf)
