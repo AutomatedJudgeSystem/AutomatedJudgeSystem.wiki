@@ -29,3 +29,17 @@ The target students for this project are those enrolled in the Object-Oriented P
 ### 3.2 Skill Level
 * Students should have a basic understanding of Java programming.
 * Students are required to have familiarity with Object-Oriented Programming concepts .
+
+# Design
+## 1. Design Patterns Used
+* ### **Observer Design Pattern**
+<p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br \></p>
+
+* [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371074/Observer.Design.Pattern.pdf)
+
+* ### **Strategy Design Pattern**
+* ### **Factory Design Pattern**
+
+## 2. SOLID Principles
+* ### **Observer Design Pattern**
+* [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371036/SOLID.Principles-.Observer.Design.Pattern.pdf)
