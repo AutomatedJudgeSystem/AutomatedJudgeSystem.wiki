@@ -47,6 +47,10 @@ The target students for this project are those enrolled in the Object-Oriented P
 
 [Factory Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371303/Factory.Design.Pattern.pdf)
 
+* ### **State Design Pattern**
+<p>In our Automated Judging System, the State Design Pattern manages diverse submission states through the Context class, enabling smooth transitions between Concrete States. Each state class encapsulates state-specific logic, promoting modularity, maintainability, and extensibility. This approach simplifies the integration of new evaluation scenarios.<br\></p>
+
+[State Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13403788/State.Design.Pattern.pdf)
 
 ## 2. SOLID Principles
 * ### **Observer Design Pattern**
@@ -57,3 +61,6 @@ The target students for this project are those enrolled in the Object-Oriented P
 
 * ### **Factory Design Pattern**
 [SOLID Principles- Factory Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371456/SOLID.Principles-.Factory.Design.Pattern.pdf)
+
+* ### **State Design Pattern**
+[SOLID Principles - State Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13403791/SOLID.Principles.-.State.Design.Pattern.pdf)
