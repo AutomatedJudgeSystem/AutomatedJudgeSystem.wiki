@@ -36,26 +36,27 @@ The target students for this project are those enrolled in the Object-Oriented P
 # Design
 ## 1. Design Patterns Used
 * ### **Template Design Pattern**
-<p>The Template Design Pattern is employed to standardize the extraction and processing of zipped files. The pattern defines a template class outlining common steps for file extraction. The subclass would then provide specific implementations, ensuring a scalable and modular approach to file processing while maintaining a clear separation of concerns.<br\></p>
+  <p>The Template Design Pattern is employed to standardize the extraction and processing of zipped files. The pattern defines a template class outlining common steps for file extraction. The subclass would then provide specific implementations, ensuring a scalable and modular approach to file processing while maintaining a clear separation of concerns.<br\></p>
 
-[Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417596/Template.Design.Pattern.pdf)
+  [Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417596/Template.Design.Pattern.pdf)
 
 * ### **Strategy Design Pattern**
-<p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
+  <p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
 
 * ### **Observer Design Pattern**
-<p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br\></p>
+  <p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br\></p>
 
-[Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372364/Observer.Design.Pattern.pdf)
+  [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372364/Observer.Design.Pattern.pdf)
 
 ## 2. SOLID Principles
 * ### **Template Design Pattern**
+  [SOLID Principles- Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13418013/SOLID.Principles-.Template.Design.Pattern.pdf)
 
 * ### **Strategy Design Pattern**
 
 * ### **Observer Design Pattern**
 
-   [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417647/SOLID.Principles-.Observer.Design.Pattern.pdf)
+  [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417647/SOLID.Principles-.Observer.Design.Pattern.pdf)
 
 
 
