@@ -35,35 +35,27 @@ The target students for this project are those enrolled in the Object-Oriented P
 
 # Design
 ## 1. Design Patterns Used
+* ### **Template Design Pattern**
+<p>The Factory Pattern is employed in the project to dynamically create file processors for the extraction and processing of Java files from submitted zipped files. The Factory is responsible for instantiating the appropriate processor based on the file type, promoting scalability and maintaining a clear separation of concerns in the file processing module.<br\></p>
+
+* ### **Strategy Design Pattern**
+<p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
+
 * ### **Observer Design Pattern**
 <p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br\></p>
 
 [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372364/Observer.Design.Pattern.pdf)
 
-* ### **Strategy Design Pattern**
-<p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
-
-[Strategy Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372371/Strategy.Design.Pattern.pdf)
-
-* ### **Factory Design Pattern**
-<p>The Factory Pattern is employed in the project to dynamically create file processors for the extraction and processing of Java files from submitted zipped files. The Factory is responsible for instantiating the appropriate processor based on the file type, promoting scalability and maintaining a clear separation of concerns in the file processing module.<br\></p>
-
-[Factory Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371303/Factory.Design.Pattern.pdf)
-
-* ### **State Design Pattern**
-<p>In our Automated Judging System, the State Design Pattern manages diverse submission states through the Context class, enabling smooth transitions between Concrete States. Each state class encapsulates state-specific logic, promoting modularity, maintainability, and extensibility. This approach simplifies the integration of new evaluation scenarios.<br\></p>
-
-[State Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13403788/State.Design.Pattern.pdf)
-
 ## 2. SOLID Principles
-* ### **Observer Design Pattern**
-[SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371478/SOLID.Principles-.Observer.Design.Pattern.pdf)
+* ### **Template Design Pattern**
 
 * ### **Strategy Design Pattern**
-[SOLID Principles- Strategy Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372141/SOLID.Principles-.Strategy.Design.Pattern.pdf)
 
-* ### **Factory Design Pattern**
-[SOLID Principles- Factory Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13371456/SOLID.Principles-.Factory.Design.Pattern.pdf)
+* ### **Observer Design Pattern**
 
-* ### **State Design Pattern**
-[SOLID Principles - State Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13403791/SOLID.Principles.-.State.Design.Pattern.pdf)
+
+
+
+
+
+
