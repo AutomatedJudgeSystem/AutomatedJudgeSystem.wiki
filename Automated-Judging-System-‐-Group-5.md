@@ -20,7 +20,8 @@ Generate a properly structured PDF report within the student's submissions folde
 Calculate an overall score for each submission based on an assignment rubric criteria specified and its associated breakdown of marks per test for each class evaluated.
 
 ## 2. Use Cases
-* [Automated Judging System Use Cases.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13370477/Automated.Judging.System.Use.Cases.pdf)
+* [Automated Judging System Use Cases.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13405326/Automated.Judging.System.Use.Cases.pdf)
+
 
 ## 3. Target Students
 ### 3.1 Audience
