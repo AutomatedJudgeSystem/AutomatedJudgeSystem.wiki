@@ -58,6 +58,14 @@ The target students for this project are those enrolled in the Object-Oriented P
 
   [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417647/SOLID.Principles-.Observer.Design.Pattern.pdf)
 
+# API Documentation
+## 1. Template Design Pattern 
+
+## 2. Strategy Design Pattern
+[API Documentation for the Strategy Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13418387/API.Documentation.for.the.Strategy.Design.Pattern.Implementation.pdf)
+
+## 3. Observer Design Pattern 
+
 # Implementation
 ## 1. How to run
 
