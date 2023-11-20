@@ -38,13 +38,29 @@ The target students for this project are those enrolled in the Object-Oriented P
 * ### **Template Design Pattern**
   <p>The Template Design Pattern is employed to standardize the extraction and processing of zipped files. The pattern defines a template class outlining common steps for file extraction. The subclass would then provide specific implementations, ensuring a scalable and modular approach to file processing while maintaining a clear separation of concerns.<br\></p>
 
+  Benefits:
+  * Enables a modular approach and easy addition of new behaviors without altering existing code.
+  * Promotes clear separation between the core algorithm and specific variations, enhancing code readability.
+  * Facilitates easy modifications to the algorithm in one place, reducing errors and enhancing maintainability.
+  * Encourages code reuse by providing a common template, minimizing redundancy across subclasses.
+
   [Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417596/Template.Design.Pattern.pdf)
 
 * ### **Strategy Design Pattern**
   <p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
 
+  Benefits:
+  * The Strategy Design Pattern allows for a modular and extensible approach to implementing different evaluation strategies.
+  * It promotes a clean separation between the client code and the specific evaluation algorithms, facilitating maintainability and code readability.
+  * Adding or modifying strategies is straightforward without affecting the core logic of the client.
+
 * ### **Observer Design Pattern**
   <p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br\></p>
+  
+  Benefits:
+  * Enables a modular and extensible architecture by allowing subjects to have multiple observers without tight coupling.
+  * Ensures loose coupling between subjects and observers, enhancing flexibility and maintainability.
+  * Supports a clean separation of concerns, with subjects managing state and observers reacting to changes.
 
   [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372364/Observer.Design.Pattern.pdf)
 
