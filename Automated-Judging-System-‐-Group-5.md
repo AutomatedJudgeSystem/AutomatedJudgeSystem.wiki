@@ -1,6 +1,8 @@
 # **Automated Judging System Documentation**
 ***
 # Introduction
+<p>The project scope involves the design and development of an automated judge system tailored for the evaluation of assignments submitted in Object-Oriented Programming 1 courses. The primary focus is on Java program assignments within the OOP 1 curriculum. It is a system that aims to streamline 
+the evaluation process, ensuring efficiency and consistency in assessing the correctness of submitted Java code.<br\></p>
 
 * [Group 5 Project Scope.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13370468/Group.5.Project.Scope.pdf)
 
