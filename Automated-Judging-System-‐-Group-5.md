@@ -36,7 +36,9 @@ The target students for this project are those enrolled in the Object-Oriented P
 # Design
 ## 1. Design Patterns Used
 * ### **Template Design Pattern**
-<p>The Factory Pattern is employed in the project to dynamically create file processors for the extraction and processing of Java files from submitted zipped files. The Factory is responsible for instantiating the appropriate processor based on the file type, promoting scalability and maintaining a clear separation of concerns in the file processing module.<br\></p>
+<p>The Template Design Pattern is employed to standardize the extraction and processing of zipped files. The pattern defines a template class outlining common steps for file extraction. The subclass would then provide specific implementations, ensuring a scalable and modular approach to file processing while maintaining a clear separation of concerns.<br\></p>
+
+[Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417596/Template.Design.Pattern.pdf)
 
 * ### **Strategy Design Pattern**
 <p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
@@ -52,6 +54,8 @@ The target students for this project are those enrolled in the Object-Oriented P
 * ### **Strategy Design Pattern**
 
 * ### **Observer Design Pattern**
+
+   [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417647/SOLID.Principles-.Observer.Design.Pattern.pdf)
 
 
 
