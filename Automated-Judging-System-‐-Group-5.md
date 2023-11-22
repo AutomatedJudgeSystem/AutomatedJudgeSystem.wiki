@@ -74,6 +74,8 @@ The target students for this project are those enrolled in the Object-Oriented P
 
   [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417647/SOLID.Principles-.Observer.Design.Pattern.pdf)
 
+## 3. Class Diagram
+
 # API Documentation
 ## 1. Template Design Pattern 
 
