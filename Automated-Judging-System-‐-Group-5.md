@@ -55,24 +55,28 @@ The target students for this project are those enrolled in the Object-Oriented P
   * Adding or modifying strategies is straightforward without affecting the core logic of the client.
 
 * ### **Observer Design Pattern**
-  <p>The Observer Pattern is utilized for the generation of the test report. The Observers are notified of changes in the state of the evaluated Java classes. This ensures that the system produces a comprehensive and up-to-date test report, accommodating changes in the classes' behavior or structure.<br\></p>
+  <p>The Observer Pattern plays a crucial role in generating test reports within the Automated Judging System. Observers, represented by classes like TestResultObserver, are notified of changes in the state of evaluated Java classes. This mechanism ensures the system's ability to produce thorough and current test reports, adapting to alterations in the behavior or structure of the classes being evaluated. The implementation fosters a flexible and dynamic approach to report generation, aligning with the system's design that incorporates the principles of the Observer Design Pattern.<br\></p>
   
   Benefits:
   * Enables a modular and extensible architecture by allowing subjects to have multiple observers without tight coupling.
   * Ensures loose coupling between subjects and observers, enhancing flexibility and maintainability.
   * Supports a clean separation of concerns, with subjects managing state and observers reacting to changes.
 
-  [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13372364/Observer.Design.Pattern.pdf)
+  [Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444553/Observer.Design.Pattern.pdf)
+
+  
 
 ## 2. SOLID Principles
 * ### **Template Design Pattern**
-  [SOLID Principles- Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13418013/SOLID.Principles-.Template.Design.Pattern.pdf)
+  
+  [SOLID Principles- Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444602/SOLID.Principles-.Template.Design.Pattern.pdf)
+
 
 * ### **Strategy Design Pattern**
 
 * ### **Observer Design Pattern**
-
-  [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417647/SOLID.Principles-.Observer.Design.Pattern.pdf)
+  
+  [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444562/SOLID.Principles-.Observer.Design.Pattern.pdf)
 
 ## 3. Class Diagram
 
@@ -83,6 +87,7 @@ The target students for this project are those enrolled in the Object-Oriented P
 [API Documentation for the Strategy Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13418387/API.Documentation.for.the.Strategy.Design.Pattern.Implementation.pdf)
 
 ## 3. Observer Design Pattern 
+[API Documentation for the Observer Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444564/API.Documentation.for.the.Observer.Design.Pattern.Implementation.pdf)
 
 # Implementation
 ## 1. How to run
