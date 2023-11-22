@@ -83,16 +83,19 @@ The target students for this project are those enrolled in the Object-Oriented P
 # API Documentation
 ## 1. Template Design Pattern 
 
+[API Documentation for the Template Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444798/API.Documentation.for.the.Template.Design.Pattern.Implementation.pdf)
+
+
 ## 2. Strategy Design Pattern
-[API Documentation for the Strategy Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13418387/API.Documentation.for.the.Strategy.Design.Pattern.Implementation.pdf)
+
 
 ## 3. Observer Design Pattern 
-[API Documentation for the Observer Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444564/API.Documentation.for.the.Observer.Design.Pattern.Implementation.pdf)
+
+[API Documentation for the Observer Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444802/API.Documentation.for.the.Observer.Design.Pattern.Implementation.pdf)
 
 # Implementation
-## 1. How to run
-
-## 2. Setup Requirements
+## How to Run and Setup Requirements
+[How to Run and Setup Requirements.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444930/How.to.Run.and.Setup.Requirements.pdf)
 
 # Testing and Evaluation
 ## 1. Test Cases and Suites
