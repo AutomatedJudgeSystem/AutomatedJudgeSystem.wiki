@@ -54,6 +54,11 @@ The target students for this project are those enrolled in the Object-Oriented P
   * It promotes a clean separation between the client code and the specific evaluation algorithms, facilitating maintainability and code readability.
   * Adding or modifying strategies is straightforward without affecting the core logic of the client.
 
+  
+  [Strategy Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13445481/Strategy.Design.Pattern.pdf)
+
+
+
 * ### **Observer Design Pattern**
   <p>The Observer Pattern plays a crucial role in generating test reports within the Automated Judging System. Observers, represented by classes like TestResultObserver, are notified of changes in the state of evaluated Java classes. This mechanism ensures the system's ability to produce thorough and current test reports, adapting to alterations in the behavior or structure of the classes being evaluated. The implementation fosters a flexible and dynamic approach to report generation, aligning with the system's design that incorporates the principles of the Observer Design Pattern.<br\></p>
   
@@ -74,11 +79,22 @@ The target students for this project are those enrolled in the Object-Oriented P
 
 * ### **Strategy Design Pattern**
 
+  [SOLID Principles- Strategy Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13445259/SOLID.Principles-.Strategy.Design.Pattern.pdf)
+
+
 * ### **Observer Design Pattern**
   
   [SOLID Principles- Observer Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13444562/SOLID.Principles-.Observer.Design.Pattern.pdf)
 
 ## 3. Class Diagram
+   * ![Class Diagram Part 1](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/assets/124291804/35798a6a-8c82-4090-87a4-a8c366650581)
+
+  * ![Class Diagram Part 2](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/assets/124291804/5649d0c3-f363-4a57-a5af-0772c30e2a2d)
+
+  * ![Class Diagram Part 3](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/assets/124291804/081746c1-8782-4292-af45-69a5f7379806)
+
+  * ![Class Diagram Part 4](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/assets/124291804/b8454b61-adb6-4160-b5a2-79e2da248b6b)
+
 
 # API Documentation
 ## 1. Template Design Pattern 
@@ -87,6 +103,8 @@ The target students for this project are those enrolled in the Object-Oriented P
 
 
 ## 2. Strategy Design Pattern
+
+[API Documentation for the Strategy Design Pattern Implementation.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13445387/API.Documentation.for.the.Strategy.Design.Pattern.Implementation.pdf)
 
 
 ## 3. Observer Design Pattern 
@@ -99,6 +117,8 @@ The target students for this project are those enrolled in the Object-Oriented P
 
 # Testing and Evaluation
 ## 1. Test Cases and Suites
+
+* [Test Cases and Test Suites.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13445406/Test.Cases.and.Test.Suites.pdf)
 
 ## 2. Demo Video Link
 
