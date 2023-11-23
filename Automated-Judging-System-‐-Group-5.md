@@ -47,7 +47,7 @@ The target students for this project are those enrolled in the Object-Oriented P
   [Template Design Pattern.pdf](https://github.com/AutomatedJudgeSystem/AutomatedJudgeSystem/files/13417596/Template.Design.Pattern.pdf)
 
 * ### **Strategy Design Pattern**
-  <p>The Strategy Pattern enables flexible algorithms for Java class evaluation. It allows diverse strategies to be implemented to account for varied assessment approaches. This dynamic framework lets the system select the most fitting evaluation strategy at runtime based on specific criteria or introduced modifications to the specified rubric.<br\></p>
+  <p>The Strategy Pattern empowers the flexible evaluation of Java classes within the context of an automated grading system. This pattern allows for the implementation of diverse strategies to accommodate various assessment approaches. By employing this dynamic framework, the system can dynamically select the most suitable evaluation strategy at runtime based on specific criteria or adjustments made to the provided rubric.<br\></p>
 
   Benefits:
   * The Strategy Design Pattern allows for a modular and extensible approach to implementing different evaluation strategies.
